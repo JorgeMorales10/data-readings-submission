@@ -1,0 +1,87 @@
+{
+  "readingId": "python-data-structures-reading2",
+  "title": "Lookups Matter — Python Data Structures",
+  "timestamp": "2026-11-20T02:23:12.946Z",
+  "persona": {
+    "name": "Bold Badger",
+    "emoji": "🦡"
+  },
+  "responses": {
+    "strategy": "I would keep a linear search when I'm checking a small list like 25 data because it won't need to go through a lot of data when searching and it could show me a good amount of information of the rest of the data. I would build a dict when I have more than 100 data being collected so it would be easier to find what I'm looking for because I won't need to see a whole print of 100 but rather the one's that I need."
+  },
+  "done": [
+    "q-recall-worst",
+    "q-recall-dictkey",
+    "q-linear",
+    "act-flip-vocab",
+    "q-brackets",
+    "q-build",
+    "q-debug",
+    "q-blank",
+    "q-selectall",
+    "q-summary",
+    "resp-strategy"
+  ],
+  "score": {
+    "earned": 11,
+    "possible": 11,
+    "pct": 100
+  },
+  "scoreDetail": {
+    "q-recall-worst": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-recall-dictkey": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-linear": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-build": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-debug": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-brackets": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-blank": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-selectall": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-summary": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "resp-strategy": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "response"
+    },
+    "act-flip-vocab": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "activity"
+    }
+  }
+}
