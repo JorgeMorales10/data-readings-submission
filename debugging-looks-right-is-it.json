@@ -1,0 +1,87 @@
+{
+  "readingId": "debugging-looks-right-is-it",
+  "title": "Looks Right. Is It? — Catching Bugs a Skim Would Miss",
+  "timestamp": "2026-11-20T02:18:11.131Z",
+  "persona": {
+    "name": "Bold Badger",
+    "emoji": "🦡"
+  },
+  "responses": {
+    "strategy": "print(finished) from section 2 count_finished.py is the file. The line creates a NameError because it does not have finished defined or could be found. It should be, print(count_finished([50, 42, 95, 38, 61])), this while help print the output.\n"
+  },
+  "done": [
+    "q-recall-loop",
+    "q-bug1",
+    "q-recall-except",
+    "q-bug2",
+    "q-bug3",
+    "q-blank",
+    "q-bug4",
+    "q-selectall",
+    "q-summary",
+    "act-flip-vocab",
+    "resp-strategy"
+  ],
+  "score": {
+    "earned": 10,
+    "possible": 11,
+    "pct": 90.9
+  },
+  "scoreDetail": {
+    "q-recall-loop": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-recall-except": {
+      "earned": 0.5,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-bug1": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-bug2": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-bug3": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-bug4": {
+      "earned": 0.5,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-blank": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-selectall": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-summary": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "resp-strategy": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "response"
+    },
+    "act-flip-vocab": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "activity"
+    }
+  }
+}
