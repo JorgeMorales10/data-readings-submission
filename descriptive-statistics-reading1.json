@@ -1,0 +1,87 @@
+{
+  "readingId": "descriptive-statistics-reading1",
+  "title": "The Loudest Number in the Room — Descriptive Statistics & Reading Distributions",
+  "timestamp": "2026-12-07T17:41:15.595Z",
+  "persona": {
+    "name": "Bold Badger",
+    "emoji": "🦡"
+  },
+  "responses": {
+    "teachback": "Simply put, the standard deviation shows a huge gap between the gifts when it was first starting off as small gaps due to the values being really close with one another then being hardly affected once they got a huge gap of value. It's like getting a weekly allowance of 10-20 dollars which would have small gap of 5-10 but if they were all of sudden gifted 100 it would spike it to at least 65 dollars."
+  },
+  "done": [
+    "act-flip-vocab",
+    "q-recall-total",
+    "q-recall-middle",
+    "q-center",
+    "q-typical",
+    "q-flag",
+    "q-median-typed",
+    "q-ai",
+    "act-drag-sort",
+    "q-summary",
+    "resp-teachback"
+  ],
+  "score": {
+    "earned": 11,
+    "possible": 11,
+    "pct": 100
+  },
+  "scoreDetail": {
+    "q-recall-total": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-recall-middle": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-center": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-typical": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-flag": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-median-typed": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-ai": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "act-drag-sort": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "activity"
+    },
+    "q-summary": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "resp-teachback": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "response"
+    },
+    "act-flip-vocab": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "activity"
+    }
+  }
+}
