@@ -1,0 +1,93 @@
+{
+  "readingId": "pandas-inspect-filter-reading1",
+  "title": "Look Before You Filter — pandas Inspect & Filter in a Notebook",
+  "timestamp": "2026-12-07T22:15:08.392Z",
+  "persona": {
+    "name": "Bold Badger",
+    "emoji": "🦡"
+  },
+  "responses": {
+    "qar": "My question for the food bank is for the empty space should I turn that as a zero or rather leave it empty with no amount to it. I assume it was a file lost and would leave it as empty cause putting zero would risk it being a false input with not the right details affecting the whole thing all together. "
+  },
+  "done": [
+    "act-flip-vocab",
+    "q-recall-print",
+    "q-recall-center",
+    "q-shape",
+    "q-order",
+    "q-dtype",
+    "q-dup",
+    "q-amp",
+    "q-parens",
+    "q-summary",
+    "q-selectall",
+    "resp-qar"
+  ],
+  "score": {
+    "earned": 12,
+    "possible": 12,
+    "pct": 100
+  },
+  "scoreDetail": {
+    "q-recall-print": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-recall-center": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-shape": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-order": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-dtype": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-dup": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-amp": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-parens": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-selectall": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-summary": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "resp-qar": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "response"
+    },
+    "act-flip-vocab": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "activity"
+    }
+  }
+}
