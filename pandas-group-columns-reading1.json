@@ -1,0 +1,87 @@
+{
+  "readingId": "pandas-group-columns-reading1",
+  "title": "One Row Per Group — pandas Grouping, New Columns & Merges",
+  "timestamp": "2026-12-08T20:39:37.495Z",
+  "persona": {
+    "name": "Bold Badger",
+    "emoji": "🦡"
+  },
+  "responses": {
+    "walkthrough": "It's for collecting a certain amount data for one specific category like a book with a different genre, action or romance. It works by splitting the rows into its own category for example, what if we have books like maze runner it would go to action while heated rivalry goes to romance. It returns with a summary of each category when needing a median or mean, giving the quantities for each genre through median or mean. One edge case could be blank values which would be N/A and would be skipped and missed out on the final output."
+  },
+  "done": [
+    "act-flip-vocab",
+    "q-recall-filter",
+    "q-recall-isna",
+    "q-count",
+    "q-nan",
+    "q-chained",
+    "q-loc",
+    "q-merge",
+    "q-selectall",
+    "q-summary",
+    "resp-walkthrough"
+  ],
+  "score": {
+    "earned": 11,
+    "possible": 11,
+    "pct": 100
+  },
+  "scoreDetail": {
+    "q-recall-filter": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-recall-isna": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-count": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-nan": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-chained": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-loc": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-merge": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-selectall": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-summary": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "resp-walkthrough": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "response"
+    },
+    "act-flip-vocab": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "activity"
+    }
+  }
+}
