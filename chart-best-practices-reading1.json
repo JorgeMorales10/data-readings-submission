@@ -1,0 +1,87 @@
+{
+  "readingId": "chart-best-practices-reading1",
+  "title": "Real Numbers, Wrong Story",
+  "timestamp": "2026-12-10T17:19:36.917Z",
+  "persona": {
+    "name": "Bold Badger",
+    "emoji": "🦡"
+  },
+  "responses": {
+    "strategy": "Before I start a chart, I check if there are any outliers checking if there are still data outside the charts range and due to it being outside could affect how we actually view the chart itself. I would also check if the range were needing to start at zero or would need a certain range for it to be correctly plotted. I would choose to write the reasoning of why its consider an outlier like due the range itself being too far for the chart be actual viewed."
+  },
+  "done": [
+    "act-flip-vocab",
+    "q-recall-type",
+    "q-recall-q1",
+    "q-bars",
+    "q-ylim",
+    "q-fliers",
+    "q-disclose",
+    "q-color",
+    "q-selectall",
+    "q-summary",
+    "resp-strategy"
+  ],
+  "score": {
+    "earned": 10,
+    "possible": 11,
+    "pct": 90.9
+  },
+  "scoreDetail": {
+    "q-recall-type": {
+      "earned": 0.5,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-recall-q1": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-bars": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-ylim": {
+      "earned": 0.5,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-fliers": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-disclose": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-color": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-selectall": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-summary": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "resp-strategy": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "response"
+    },
+    "act-flip-vocab": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "activity"
+    }
+  }
+}
