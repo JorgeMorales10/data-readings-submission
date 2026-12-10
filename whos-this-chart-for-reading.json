@@ -1,0 +1,93 @@
+{
+  "readingId": "whos-this-chart-for-reading",
+  "title": "Who's This Chart For?",
+  "timestamp": "2026-12-10T16:14:32.602Z",
+  "persona": {
+    "name": "Bold Badger",
+    "emoji": "🦡"
+  },
+  "responses": {
+    "strategy": "Before I share a chart, I will explain each label I written involving the title of the point of the chart, explaining the x and y axis to show how we will value the chart if line or a bar chart. I will need to explain the kind of information I will be using for my chart and making sure it is specific to that information because any other or outside data would be confusing to look for in the chart when I'm not basing it on those data. I would make sure that the chart is align to the kind of data given and that it wasn't randomly placed where it led to more confusion."
+  },
+  "done": [
+    "act-flip-vocab",
+    "q-recall-group",
+    "q-recall-cols",
+    "q-corr",
+    "q-ai",
+    "q-title",
+    "q-xlabel",
+    "q-dtype",
+    "q-line",
+    "act-drag-charts",
+    "q-summary",
+    "resp-strategy"
+  ],
+  "score": {
+    "earned": 12,
+    "possible": 12,
+    "pct": 100
+  },
+  "scoreDetail": {
+    "q-recall-group": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-recall-cols": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-corr": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-ai": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-title": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-xlabel": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-dtype": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-line": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "act-drag-charts": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "activity"
+    },
+    "q-summary": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "resp-strategy": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "response"
+    },
+    "act-flip-vocab": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "activity"
+    }
+  }
+}
