@@ -1,0 +1,81 @@
+{
+  "readingId": "missing-data-reading1-dropfillorflag",
+  "title": "Drop, Fill, or Flag — Handling Missing Data in pandas",
+  "timestamp": "2026-12-17T15:21:04.572Z",
+  "persona": {
+    "name": "Bold Badger",
+    "emoji": "🦡"
+  },
+  "responses": {
+    "strategy": "I chose to drop missing data because they were missing the main values of how calculate things and it would be hard to determine certain outputs, it affects the mean, median of the rows and it will be hard to decide because it has no input. If I were to choose to fill it helps determine with what were given the value it was missing and for flag missing data is where we can't assume the missing value and would need a warning of the unknown."
+  },
+  "done": [
+    "act-flip-vocab",
+    "q-recall-isna",
+    "q-recall-skew",
+    "q-count",
+    "q-drop",
+    "q-fills",
+    "q-blank",
+    "act-drag-sort",
+    "q-summary",
+    "resp-strategy"
+  ],
+  "score": {
+    "earned": 10,
+    "possible": 10,
+    "pct": 100
+  },
+  "scoreDetail": {
+    "q-recall-isna": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-recall-skew": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-count": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-drop": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-fills": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-blank": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "act-drag-sort": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "activity"
+    },
+    "q-summary": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "resp-strategy": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "response"
+    },
+    "act-flip-vocab": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "activity"
+    }
+  }
+}
